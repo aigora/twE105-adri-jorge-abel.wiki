@@ -39,3 +39,6 @@ en este menú eliges la opción que deses:
 
 **Menu de desencriptacion:**
 ![](https://github.com/aigora/twE105-adri-jorge-abel/blob/master/imagenes/menu%20de%20desencriptacion.png)
+
+**Menu de informacion:**
+![](https://github.com/aigora/twE105-adri-jorge-abel/blob/master/imagenes/menu%20de%20desencriptacion.png)
