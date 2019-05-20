@@ -25,3 +25,5 @@ En este tipo de código el ordenador asigna a cada letra un valor numérico defi
  ## **3.-TUTORIAL:**
 **Menu Principal:**
 ![](https://github.com/aigora/twE105-adri-jorge-abel/blob/master/imagenes/menu%20principal.png)
+en este menú eliges la opción que deses:
+**Menu de Encriptacion:**
