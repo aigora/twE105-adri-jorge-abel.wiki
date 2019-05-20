@@ -22,7 +22,9 @@ Este tipo de código es un cifrado por desplazamiento. Consiste en la sustituci�
 **2.4.2-CODIGO ASCII:**
 En este tipo de código el ordenador asigna a cada letra un valor numérico definido por la tabla ASCII. Al usuario se le entrega el valor asignado a cada letra.
 **2.4.3-CODIGO WINDINGS:**
-Este tipo de código convierte cada letra en un caracter predeterminado
+Este tipo de código convierte cada letra en un caracter predeterminado.
+**2.4.3-CODIGO TRANSPOSICION:**
+Este tipo de código elimina los espacios del texto. Agrupa el resto de caracteres en grupos de 10. Por último se cambia el orden de los caracteres dentro de sus respectivos grupos, manteniendo el orden de los grupos.
 
  ## **3.-TUTORIAL:**
 **Menu Principal:**
